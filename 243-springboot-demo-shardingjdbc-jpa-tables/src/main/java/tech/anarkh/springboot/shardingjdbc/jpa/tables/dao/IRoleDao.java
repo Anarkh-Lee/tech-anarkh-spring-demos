@@ -1,0 +1,12 @@
+package tech.anarkh.springboot.shardingjdbc.jpa.tables.dao;
+
+import org.springframework.stereotype.Repository;
+import tech.anarkh.springboot.shardingjdbc.jpa.tables.entity.Role;
+
+/**
+ * @author anarkh
+ */
+@Repository
+public interface IRoleDao extends IBaseDao<Role, Long> {
+
+}
